@@ -7,13 +7,13 @@ import { toCanonicalPath } from '../i18n/routes';
 import { openConsentBanner } from '../hooks/useConsent';
 import { ChatIcon, FacebookIcon, InstagramIcon, MailIcon, YoutubeIcon } from './icons';
 
-/** Order set by the client. `live: false` keeps a name without a link until its domain works. */
+/** Order set by the client. */
 const GROUP_SITES = [
-  { host: 'bau-primavista.de', live: true },
-  { host: 'sanierung-primavista.de', live: true },
-  { host: 'primavista-bauprojekte.com', live: true },
-  { host: 'trockenbau-primavista.ch', live: true },
-  { host: 'reinigung-primavista.de', live: false },
+  'bau-primavista.de',
+  'sanierung-primavista.de',
+  'primavista-bauprojekte.com',
+  'trockenbau-primavista.ch',
+  'reinigung-primavista.com',
 ];
 
 export default function Footer() {
@@ -175,10 +175,8 @@ export default function Footer() {
           <div>
             <h3 id="footer-group">PRIMA VISTA B&amp;G GRUPPE</h3>
             <ul aria-label={t('footer.groupSites')}>
-              {GROUP_SITES.map(({ host, live }) => (
-                <li key={host}>
-                  {live ? <a href={`https://${host}`}>{host}</a> : <span>{host}</span>}
-                </li>
+              {GROUP_SITES.map((host) => (
+                <li key={host}><a href={`https://${host}`}>{host}</a></li>
               ))}
             </ul>
           </div>
