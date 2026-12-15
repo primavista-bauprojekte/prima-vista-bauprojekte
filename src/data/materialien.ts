@@ -69,7 +69,7 @@ export type MaterialCatalogue = {
 };
 
 export const MATERIAL_CATEGORIES: MaterialCategory[] = [
-  { key: 'dekoration', icon: 'swatch', image: `${IMG}/kategorie-dekoration-akustik.webp` },
+  { key: 'dekoration', icon: 'swatch', image: `${IMG}/kategorie-dekoration-raum.webp` },
   { key: 'fliesen', icon: 'tile', image: `${IMG}/kategorie-fliesen-naturstein.webp` },
   { key: 'boeden', icon: 'layers', image: `${IMG}/kategorie-boeden-holzdesign.webp` },
   { key: 'bad', icon: 'bath', image: `${IMG}/kategorie-bad-sanitaer.webp` },
