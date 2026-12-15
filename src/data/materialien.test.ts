@@ -55,6 +55,11 @@ describe('material showroom data', () => {
     }
   });
 
+  it.each([['de', de], ['en', en], ['fr', fr], ['it', it_]])('states the real category, catalogue and manufacturer counts in %s', (_locale, pages) => {
+    const stated = pages.material.meta.slice(0, 3).map(({ value }) => Number.parseInt(value, 10));
+    expect(stated).toEqual([MATERIAL_CATEGORIES.length, MATERIAL_CATALOGUES.length, MATERIAL_PARTNERS.length]);
+  });
+
   it('ships the JPEG 2000 decoder of the installed pdf.js version', () => {
     const { version } = JSON.parse(readFileSync('node_modules/pdfjs-dist/package.json', 'utf8')) as { version: string };
     const file = 'openjpeg_nowasm_fallback.js';

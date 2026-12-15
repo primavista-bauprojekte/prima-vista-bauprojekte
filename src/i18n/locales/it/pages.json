@@ -256,14 +256,14 @@
   },
   "material": {
     "metaTitle": "Materiali e cataloghi – showroom online",
-    "metaDescription": "Piastrelle, pavimenti, porte, bagno, luce e facciate: sfoglia i cataloghi online e invia i tuoi preferiti a Prima Vista.",
+    "metaDescription": "Carte da parati, acustica, piastrelle, pavimenti, porte, bagno, luce e facciate: sfoglia i cataloghi online e invia i tuoi preferiti a Prima Vista.",
     "crumbLabel": "Mondo dei materiali",
     "title": "Scoprire i <em>materiali.</em><br/>A ogni ora.",
-    "lede": "Piastrelle, pavimenti, porte, bagno e luce dalle nostre collezioni — sfoglia i cataloghi qui, senza spostarti.",
+    "lede": "Carte da parati, acustica, piastrelle, pavimenti, porte, bagno e luce dalle nostre collezioni — sfoglia i cataloghi qui, senza spostarti.",
     "meta": [
       {
         "label": "Aree",
-        "value": "6 categorie"
+        "value": "7 categorie"
       },
       {
         "label": "Cataloghi",
@@ -271,7 +271,7 @@
       },
       {
         "label": "Produttori",
-        "value": "5 collezioni"
+        "value": "8 collezioni"
       },
       {
         "label": "Campioni",
@@ -302,6 +302,10 @@
     "sampleNote": "Volentieri portiamo i campioni di queste collezioni all’appuntamento gratuito.",
     "emptyCategory": "Stiamo preparando la documentazione per quest’area. Contattateci e vi inviamo le collezioni adatte.",
     "categories": {
+      "dekoration": {
+        "name": "Decorazione, acustica, carte da parati e tessuti",
+        "desc": "Carte da parati, rivestimenti murali tessili, materiali acustici e tessuti decorativi per pareti, mobili e spazi commerciali."
+      },
       "fliesen": {
         "name": "Piastrelle e pietra naturale",
         "desc": "Gres porcellanato, grandi formati, pietra naturale e mosaico."
@@ -414,6 +418,18 @@
       }
     },
     "partners": {
+      "vescom": {
+        "origin": "Paesi Bassi",
+        "desc": "Rivestimenti murali, tessuti per imbottiti e tendaggi per uffici, hotel e altri spazi commerciali."
+      },
+      "oracDecor": {
+        "origin": "Belgio",
+        "desc": "Pannelli murali 3D, modanature decorative, cornici e battiscopa."
+      },
+      "spaeh": {
+        "origin": "Germania",
+        "desc": "Elementi acustici in PET riciclato per pareti e soffitti, prodotti in Germania."
+      },
       "atlasConcorde": {
         "origin": "Italia",
         "desc": "Gres porcellanato italiano con effetto marmo, pietra, legno e cemento, anche in grandi formati."

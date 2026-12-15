@@ -256,14 +256,14 @@
   },
   "material": {
     "metaTitle": "Materialien & Kataloge – Online-Showroom",
-    "metaDescription": "Fliesen, Böden, Türen, Bad, Licht und Fassade: Kataloge online durchblättern und Favoriten an Prima Vista senden.",
+    "metaDescription": "Tapeten, Akustik, Fliesen, Böden, Türen, Bad, Licht und Fassade: Kataloge online durchblättern und Favoriten an Prima Vista senden.",
     "crumbLabel": "Materialwelt",
     "title": "Materialien <em>entdecken.</em><br/>Rund um die Uhr.",
-    "lede": "Fliesen, Böden, Türen, Bad und Licht aus unseren Kollektionen — Kataloge direkt hier durchblättern, ganz ohne Anfahrt.",
+    "lede": "Tapeten, Akustik, Fliesen, Böden, Türen, Bad und Licht aus unseren Kollektionen — Kataloge direkt hier durchblättern, ganz ohne Anfahrt.",
     "meta": [
       {
         "label": "Bereiche",
-        "value": "6 Kategorien"
+        "value": "7 Kategorien"
       },
       {
         "label": "Kataloge",
@@ -271,7 +271,7 @@
       },
       {
         "label": "Hersteller",
-        "value": "5 Kollektionen"
+        "value": "8 Kollektionen"
       },
       {
         "label": "Muster",
@@ -302,6 +302,10 @@
     "sampleNote": "Muster der Kollektionen bringen wir gerne zum kostenlosen Termin mit.",
     "emptyCategory": "Für diesen Bereich stellen wir die Unterlagen gerade zusammen. Sprechen Sie uns an — wir senden Ihnen die passenden Kollektionen zu.",
     "categories": {
+      "dekoration": {
+        "name": "Dekoration, Akustik & Tapeten & Textil",
+        "desc": "Tapeten, textile Wandbeläge, Akustikmaterialien und Dekorstoffe für Wände, Möbel und Objekte."
+      },
       "fliesen": {
         "name": "Fliesen & Naturstein",
         "desc": "Feinsteinzeug, Großformate, Naturstein und Mosaik."
@@ -414,6 +418,18 @@
       }
     },
     "partners": {
+      "vescom": {
+        "origin": "Niederlande",
+        "desc": "Wandbeläge, Möbel- und Vorhangstoffe für Büros, Hotels und andere Objekte."
+      },
+      "oracDecor": {
+        "origin": "Belgien",
+        "desc": "3D-Wandpaneele, Zierprofile, Deckenleisten und Sockelleisten."
+      },
+      "spaeh": {
+        "origin": "Deutschland",
+        "desc": "Akustikelemente aus recyceltem PET für Wände und Decken, gefertigt in Deutschland."
+      },
       "atlasConcorde": {
         "origin": "Italien",
         "desc": "Italienisches Feinsteinzeug in Marmor-, Stein-, Holz- und Betonoptik, auch in Großformaten."

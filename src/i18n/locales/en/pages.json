@@ -256,14 +256,14 @@
   },
   "material": {
     "metaTitle": "Materials & catalogues – online showroom",
-    "metaDescription": "Tiles, floors, doors, bathrooms, lighting and façades: browse the catalogues online and send your favourites to Prima Vista.",
+    "metaDescription": "Wallpapers, acoustics, tiles, floors, doors, bathrooms, lighting and façades: browse the catalogues online and send your favourites to Prima Vista.",
     "crumbLabel": "Material world",
     "title": "Discover <em>materials.</em><br/>Around the clock.",
-    "lede": "Tiles, floors, doors, bathrooms and lighting from our collections — browse the catalogues right here, without travelling to a showroom.",
+    "lede": "Wallpapers, acoustics, tiles, floors, doors, bathrooms and lighting from our collections — browse the catalogues right here, without travelling to a showroom.",
     "meta": [
       {
         "label": "Areas",
-        "value": "6 categories"
+        "value": "7 categories"
       },
       {
         "label": "Catalogues",
@@ -271,7 +271,7 @@
       },
       {
         "label": "Manufacturers",
-        "value": "5 collections"
+        "value": "8 collections"
       },
       {
         "label": "Samples",
@@ -302,6 +302,10 @@
     "sampleNote": "We are glad to bring samples of these collections to your free appointment.",
     "emptyCategory": "We are putting the documents for this area together. Get in touch and we will send you the matching collections.",
     "categories": {
+      "dekoration": {
+        "name": "Decoration, acoustics, wallpaper & textiles",
+        "desc": "Wallpapers, textile wallcoverings, acoustic materials and decorative fabrics for walls, furniture and commercial interiors."
+      },
       "fliesen": {
         "name": "Tiles & natural stone",
         "desc": "Porcelain stoneware, large formats, natural stone and mosaic."
@@ -414,6 +418,18 @@
       }
     },
     "partners": {
+      "vescom": {
+        "origin": "Netherlands",
+        "desc": "Wallcoverings, upholstery and curtain fabrics for offices, hotels and other commercial interiors."
+      },
+      "oracDecor": {
+        "origin": "Belgium",
+        "desc": "3D wall panels, decorative mouldings, coving and skirting boards."
+      },
+      "spaeh": {
+        "origin": "Germany",
+        "desc": "Acoustic elements in recycled PET for walls and ceilings, made in Germany."
+      },
       "atlasConcorde": {
         "origin": "Italy",
         "desc": "Italian porcelain stoneware in marble, stone, wood and concrete looks, including large formats."

@@ -40,6 +40,8 @@
 .mat-partners,
 .mat-card__chapters { list-style: none; margin: 0; padding: 0; }
 .mat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+/* Seven categories: the first spans the row so the other six fill theirs. */
+.mat-grid > li:first-child { grid-column: 1 / -1; }
 .mat-tile {
   position: relative;
   display: flex;
