@@ -178,6 +178,10 @@
     "request": "Richiedi un preventivo express",
     "appointment": "Fissa un appuntamento"
   },
+  "showroom": {
+    "eyebrow": "Showroom online",
+    "open": "Apri la galleria dei materiali"
+  },
   "trades": {
     "eyebrow": "Lavorazioni",
     "title": "Diciannove lavorazioni,<br/><em>un'unica mano.</em>",

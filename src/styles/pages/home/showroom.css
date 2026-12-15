@@ -1,0 +1,113 @@
+/* ---- Showroom: entry to the material gallery ---- */
+.home-showroom {
+  --showroom-bg: #efe6dd;
+  --showroom-title: #171412;
+  --showroom-accent: #826140;
+  --showroom-muted: #5b5752;
+
+  background: var(--showroom-bg);
+  padding: clamp(76px, 7vw, 116px) 0;
+}
+
+:root[data-theme='dark'] .home-showroom {
+  --showroom-bg: #1a1714;
+  --showroom-title: var(--pv-bone);
+  --showroom-accent: var(--pv-copper-bright);
+  --showroom-muted: var(--pv-text-on-dark-muted);
+}
+
+/* The trades section has no top padding of its own */
+.home-showroom + .packages-showcase { padding-top: clamp(82px, 7vw, 124px); }
+
+.home-showroom__head {
+  max-width: var(--pv-shell);
+  margin: 0 auto clamp(32px, 3.5vw, 52px);
+  padding: 0 var(--pv-shell-gutter);
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(300px, .75fr);
+  gap: clamp(28px, 5vw, 96px);
+  align-items: end;
+}
+
+.home-showroom__head h2 {
+  margin: 0;
+  color: var(--showroom-title);
+  font-family: var(--pv-font-serif);
+  font-size: clamp(40px, 4.8vw, 82px);
+  font-style: italic;
+  font-weight: 500;
+  line-height: .98;
+}
+.home-showroom__head h2 em { display: block; color: var(--showroom-accent); }
+
+.home-showroom__aside { display: grid; gap: 24px; justify-items: start; }
+.home-showroom__aside p {
+  max-width: 520px;
+  margin: 0;
+  color: var(--showroom-muted);
+  font-family: var(--pv-font-body);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.home-showroom__grid {
+  max-width: var(--pv-shell);
+  margin: 0 auto;
+  padding: 0 var(--pv-shell-gutter);
+  list-style: none;
+  display: grid;
+  grid-template-columns: 2fr repeat(3, minmax(0, 1fr));
+  grid-auto-rows: clamp(220px, 19vw, 300px);
+  gap: clamp(10px, 1vw, 16px);
+}
+.home-showroom__grid li:first-child { grid-row: span 2; }
+
+.home-showroom__grid a {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  height: 100%;
+  overflow: hidden;
+  color: #fff; /* on a photo, so the same in both themes */
+  text-decoration: none;
+}
+.home-showroom__grid a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(17, 14, 12, 0) 35%, rgba(17, 14, 12, .82) 100%);
+}
+.home-showroom__grid img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 600ms var(--pv-ease-out);
+}
+.home-showroom__grid a:hover img { transform: scale(1.04); }
+.home-showroom__grid a:focus-visible { outline: 3px solid var(--showroom-accent); outline-offset: 3px; }
+.home-showroom__grid strong {
+  position: relative;
+  z-index: 1;
+  padding: 20px;
+  font-family: var(--pv-font-serif);
+  font-size: clamp(1.25rem, 1.5vw, 1.625rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+.home-showroom__grid li:first-child strong { padding: 28px; font-size: clamp(1.625rem, 2.4vw, 2.5rem); }
+
+@media (max-width: 1080px) {
+  .home-showroom__head { grid-template-columns: minmax(0, 1fr); }
+  .home-showroom__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: clamp(250px, 56vw, 560px); grid-auto-rows: 240px; }
+  .home-showroom__grid li:first-child { grid-column: 1 / -1; grid-row: auto; }
+}
+@media (max-width: 640px) {
+  .home-showroom__grid { grid-template-rows: 250px; grid-auto-rows: 170px; }
+  .home-showroom__grid strong { padding: 14px; font-size: 1.125rem; hyphens: auto; }
+  .home-showroom__grid li:first-child strong { padding: 18px; font-size: 1.5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-showroom__grid img { transition: none; }
+}

@@ -178,6 +178,10 @@
     "request": "Blitzangebot anfordern",
     "appointment": "Termin vereinbaren"
   },
+  "showroom": {
+    "eyebrow": "Online-Showroom",
+    "open": "Materialgalerie öffnen"
+  },
   "trades": {
     "eyebrow": "Gewerke",
     "title": "Neunzehn Gewerke,<br/><em>eine Hand.</em>",
