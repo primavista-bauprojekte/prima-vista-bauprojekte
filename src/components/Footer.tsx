@@ -7,14 +7,15 @@ import { toCanonicalPath } from '../i18n/routes';
 import { openConsentBanner } from '../hooks/useConsent';
 import { ChatIcon, FacebookIcon, InstagramIcon, MailIcon, YoutubeIcon } from './icons';
 
-/** Order set by the client. `live: false` keeps a name without a link until its domain works. */
+/** Order set by the client; `key` names the field under footer.group. */
 const GROUP_SITES = [
-  { host: 'bau-primavista.de', live: true },
-  { host: 'sanierung-primavista.de', live: true },
-  { host: 'primavista-bauprojekte.com', live: true },
-  { host: 'trockenbau-primavista.ch', live: true },
-  { host: 'reinigung-primavista.de', live: false },
-];
+  { key: 'bau', host: 'bau-primavista.de' },
+  { key: 'sanierung', host: 'sanierung-primavista.de' },
+  { key: 'bauprojekte', host: 'primavista-bauprojekte.com' },
+  { key: 'trockenbau', host: 'trockenbau-primavista.ch' },
+  { key: 'reinigung', host: 'reinigung-primavista.com' },
+] as const;
+const THIS_SITE = 'primavista-bauprojekte.com';
 
 export default function Footer() {
   const { t } = useTranslation();
@@ -171,17 +172,21 @@ export default function Footer() {
           </div>
         </div>
         <section className="pv-footer__group" aria-labelledby="footer-group">
-          <img src="/assets/img/logo-bg-gruppe.webp" alt="" width="900" height="247" loading="lazy" />
-          <div>
+          <div className="pv-footer__group-head">
+            <img className="pv-footer__group-logo pv-footer__group-logo--light" src="/assets/img/logo-bg-gruppe-hell.webp" alt="" width="880" height="220" loading="lazy" />
+            <img className="pv-footer__group-logo pv-footer__group-logo--dark" src="/assets/img/logo-bg-gruppe-dunkel.webp" alt="" width="880" height="220" loading="lazy" />
             <h3 id="footer-group">PRIMA VISTA B&amp;G GRUPPE</h3>
-            <ul aria-label={t('footer.groupSites')}>
-              {GROUP_SITES.map(({ host, live }) => (
-                <li key={host}>
-                  {live ? <a href={`https://${host}`}>{host}</a> : <span>{host}</span>}
-                </li>
-              ))}
-            </ul>
           </div>
+          <ul className="pv-footer__group-sites" aria-label={t('footer.groupSites')}>
+            {GROUP_SITES.map(({ key, host }) => (
+              <li key={key}>
+                <a href={`https://${host}`} aria-current={host === THIS_SITE ? 'true' : undefined}>
+                  <strong>{t(`footer.group.${key}`)}</strong>
+                  <span>{host}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
         </section>
         <div className="pv-footer__bottom">
           <small>{t('footer.copyright')}</small>

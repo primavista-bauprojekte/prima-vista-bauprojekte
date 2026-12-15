@@ -101,6 +101,7 @@
       "contactForm": "Kontaktformular"
     },
     "admin": "Admin",
+    "group": { "bau": "Bau", "sanierung": "Sanierung", "bauprojekte": "Bauprojekte", "trockenbau": "Trockenbau", "reinigung": "Bio Reinigung" },
     "groupSites": "Websites der Unternehmensgruppe",
     "imprint": "Impressum",
     "privacy": "Datenschutz",
