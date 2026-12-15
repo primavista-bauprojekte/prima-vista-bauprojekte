@@ -33,7 +33,7 @@
         "@types/pdfkit": "^0.17.7",
         "bcryptjs": "^3.0.3",
         "google-auth-library": "^11.3.4",
-        "i18next": "^26.4.6",
+        "i18next": "^27.2.12",
         "jsonwebtoken": "^9.0.3",
         "mongodb": "^7.10.0",
         "mongoose": "^9.13.1",
