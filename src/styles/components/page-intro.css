@@ -92,6 +92,22 @@
 .page-intro__inner > * {
   min-width: 0;
 }
+/* For detailed, high-contrast photos: a soft backdrop behind each text column. */
+.page-intro--busy-photo .page-intro__inner > * {
+  position: relative;
+}
+.page-intro--busy-photo .page-intro__inner > *::before {
+  content: '';
+  position: absolute;
+  inset: -28px;
+  z-index: -1;
+  background: color-mix(in srgb, var(--pv-cream) 74%, transparent);
+  filter: blur(22px);
+  pointer-events: none;
+}
+.page-intro--busy-photo .crumb {
+  color: var(--pv-ink);
+}
 .crumb {
   font-family: var(--pv-font-display);
   font-size: 11px;
