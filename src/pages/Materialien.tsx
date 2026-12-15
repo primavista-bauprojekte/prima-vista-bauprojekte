@@ -12,6 +12,9 @@ import { useMerkliste } from '../hooks/useMerkliste';
 import { usePageTitle } from '../hooks/usePageTitle';
 import '../styles/pages/materialien.css';
 
+// The decoration picture is a tile image only — not made for the full-width header.
+const HERO_IMAGES = MATERIAL_CATEGORIES.filter(({ key }) => key !== 'dekoration').map(({ image }) => image);
+
 // pdf.js and page-flip only load once a catalogue is opened.
 const loadReader = () => import('../components/materialien/CatalogueReader');
 const CatalogueReader = lazy(loadReader);
@@ -51,8 +54,8 @@ export default function Materialien() {
   return (
     <>
       <PageIntro
-        backgroundImage={MATERIAL_CATEGORIES[0].image}
-        backgroundImages={MATERIAL_CATEGORIES.map((entry) => entry.image)}
+        backgroundImage={HERO_IMAGES[0]}
+        backgroundImages={HERO_IMAGES}
         crumbNumber="06"
         crumbLabel={t('material.crumbLabel')}
         title={<Trans i18nKey="pages:material.title" components={{ em: <em />, br: <br /> }} />}

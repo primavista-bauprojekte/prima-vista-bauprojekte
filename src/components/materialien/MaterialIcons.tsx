@@ -14,6 +14,16 @@ const base: IconProps = {
   focusable: false,
 };
 
+function SwatchIcon(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path d="M7 3h13v15H7" />
+      <path d="M7 3a3 3 0 0 0-3 3v12a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z" />
+      <path d="M13 3v15M16.5 3v15" />
+    </svg>
+  );
+}
+
 function TileIcon(props: IconProps) {
   return (
     <svg {...base} {...props}>
@@ -75,6 +85,7 @@ function WindowIcon(props: IconProps) {
 }
 
 const ICONS: Record<MaterialIconKey, (props: IconProps) => React.ReactElement> = {
+  swatch: SwatchIcon,
   tile: TileIcon,
   layers: LayersIcon,
   bath: BathIcon,

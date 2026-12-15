@@ -256,14 +256,14 @@
   },
   "material": {
     "metaTitle": "Matériaux et catalogues – showroom en ligne",
-    "metaDescription": "Carrelage, sols, portes, salle de bain, éclairage et façades : feuilletez les catalogues en ligne et envoyez vos favoris à Prima Vista.",
+    "metaDescription": "Papiers peints, acoustique, carrelage, sols, portes, salle de bain, éclairage et façades : feuilletez les catalogues en ligne et envoyez vos favoris à Prima Vista.",
     "crumbLabel": "Univers des matériaux",
     "title": "Découvrir les <em>matériaux.</em><br/>À toute heure.",
-    "lede": "Carrelage, sols, portes, salle de bain et éclairage de nos collections — feuilletez les catalogues ici, sans vous déplacer.",
+    "lede": "Papiers peints, acoustique, carrelage, sols, portes, salle de bain et éclairage de nos collections — feuilletez les catalogues ici, sans vous déplacer.",
     "meta": [
       {
         "label": "Univers",
-        "value": "6 catégories"
+        "value": "7 catégories"
       },
       {
         "label": "Catalogues",
@@ -271,7 +271,7 @@
       },
       {
         "label": "Fabricants",
-        "value": "5 collections"
+        "value": "8 collections"
       },
       {
         "label": "Échantillons",
@@ -302,6 +302,10 @@
     "sampleNote": "Nous apportons volontiers des échantillons de ces collections au rendez-vous gratuit.",
     "emptyCategory": "Nous rassemblons les documents de cet univers. Contactez-nous et nous vous envoyons les collections correspondantes.",
     "categories": {
+      "dekoration": {
+        "name": "Décoration, acoustique, papiers peints et textiles",
+        "desc": "Papiers peints, revêtements muraux textiles, matériaux acoustiques et tissus décoratifs pour murs, meubles et espaces professionnels."
+      },
       "fliesen": {
         "name": "Carrelage et pierre naturelle",
         "desc": "Grès cérame, grands formats, pierre naturelle et mosaïque."
@@ -414,6 +418,18 @@
       }
     },
     "partners": {
+      "vescom": {
+        "origin": "Pays-Bas",
+        "desc": "Revêtements muraux, tissus d’ameublement et de rideaux pour bureaux, hôtels et autres espaces professionnels."
+      },
+      "oracDecor": {
+        "origin": "Belgique",
+        "desc": "Panneaux muraux 3D, moulures décoratives, corniches et plinthes."
+      },
+      "spaeh": {
+        "origin": "Allemagne",
+        "desc": "Éléments acoustiques en PET recyclé pour murs et plafonds, fabriqués en Allemagne."
+      },
       "atlasConcorde": {
         "origin": "Italie",
         "desc": "Grès cérame italien aspect marbre, pierre, bois et béton, également en grands formats."

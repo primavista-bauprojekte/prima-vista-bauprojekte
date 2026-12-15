@@ -16,6 +16,7 @@ export const CATALOGUE_BASE = '/kataloge';
 const IMG = '/assets/img/materialien';
 
 export type MaterialCategoryKey =
+  | 'dekoration'
   | 'fliesen'
   | 'boeden'
   | 'bad'
@@ -28,7 +29,7 @@ export type MaterialSubKey = 'vinyl' | 'parkett';
 /** Anything the catalogue list can be filtered by. */
 export type MaterialFilterKey = MaterialCategoryKey | MaterialSubKey;
 
-export type MaterialIconKey = 'tile' | 'layers' | 'bath' | 'door' | 'bulb' | 'window';
+export type MaterialIconKey = 'swatch' | 'tile' | 'layers' | 'bath' | 'door' | 'bulb' | 'window';
 
 export type MaterialCategory = {
   key: MaterialCategoryKey;
@@ -68,6 +69,7 @@ export type MaterialCatalogue = {
 };
 
 export const MATERIAL_CATEGORIES: MaterialCategory[] = [
+  { key: 'dekoration', icon: 'swatch', image: `${IMG}/kategorie-dekoration-akustik.webp` },
   { key: 'fliesen', icon: 'tile', image: `${IMG}/kategorie-fliesen-naturstein.webp` },
   { key: 'boeden', icon: 'layers', image: `${IMG}/kategorie-boeden-holzdesign.webp` },
   { key: 'bad', icon: 'bath', image: `${IMG}/kategorie-bad-sanitaer.webp` },
@@ -82,6 +84,24 @@ export const MATERIAL_SUBCATEGORIES: MaterialSubcategory[] = [
 ];
 
 export const MATERIAL_PARTNERS: MaterialPartner[] = [
+  {
+    key: 'vescom',
+    name: 'Vescom',
+    url: 'https://vescom.com',
+    categories: ['dekoration'],
+  },
+  {
+    key: 'oracDecor',
+    name: 'Orac Decor',
+    url: 'https://www.oracdecor.com',
+    categories: ['dekoration'],
+  },
+  {
+    key: 'spaeh',
+    name: 'SPÄH',
+    url: 'https://spaeh.de/',
+    categories: ['dekoration'],
+  },
   {
     key: 'atlasConcorde',
     name: 'Atlas Concorde',
