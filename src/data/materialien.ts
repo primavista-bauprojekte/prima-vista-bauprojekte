@@ -99,7 +99,7 @@ export const MATERIAL_PARTNERS: MaterialPartner[] = [
   {
     key: 'spaeh',
     name: 'SPÄH',
-    url: 'https://spaeh.de/',
+    url: 'https://spaeh-da.com/',
     categories: ['dekoration'],
   },
   {
