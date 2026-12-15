@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import CalcPage from '../components/common/CalcPage';
+import HorecaProjects from '../components/gastronomie-ausbau/HorecaProjects';
 import GastronomieAusbauBoard from '../components/gastronomie-ausbau/GastronomieAusbauBoard';
 import GastronomieAusbauResult from '../components/gastronomie-ausbau/GastronomieAusbauResult';
 import {
@@ -49,9 +50,12 @@ export default function GastronomieAusbau() {
     <CalcPage
       pageKey="gastro"
       crumbNumber="07"
-      backgroundImage="/assets/img/proj-restaurant-dining.webp"
-      className="kalk-intro"
+      backgroundImage="/assets/img/gastronomie-horeca.webp"
+      className="kalk-intro page-intro--busy-photo"
+      wrapSection={false}
     >
+      <HorecaProjects />
+      <section className="kalkulator">
       <div className="kalkulator__inner">
         <GastronomieAusbauBoard
           gastronomieType={gastronomieType}
@@ -73,6 +77,7 @@ export default function GastronomieAusbau() {
           kindLabel={GASTRONOMIE_TYPES.find((t) => t.value === gastronomieType)?.label ?? 'Gastronomieausbau'}
         />
       </div>
+      </section>
     </CalcPage>
   );
 }

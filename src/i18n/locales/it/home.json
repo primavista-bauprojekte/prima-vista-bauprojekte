@@ -121,9 +121,10 @@
       },
       "gastronomie": {
         "num": "№ 03 — Concept",
-        "title": "Allestimento<br/>ristorazione",
-        "desc": "Ristoranti, bar, hotel: dal concept all'inaugurazione — chiavi in mano.",
-        "alt": "Allestimento ristorazione"
+        "title": "Ristorazione<br/>& HoReCa",
+        "desc": "Ristoranti, bar, caffè e hotel – dal concept individuale all’allestimento degli interni, fino all’apertura chiavi in mano.",
+        "more": "Scopri i progetti",
+        "alt": "Bar con bancone illuminato, sgabelli e poltrona lounge"
       },
       "buero": {
         "num": "№ 04 — Ufficio",

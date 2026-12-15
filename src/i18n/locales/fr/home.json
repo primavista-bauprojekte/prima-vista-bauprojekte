@@ -121,9 +121,10 @@
       },
       "gastronomie": {
         "num": "№ 03 — Concept",
-        "title": "Aménagement<br/>de restaurant",
-        "desc": "Restaurants, bars, hôtels : de la phase concept à l'ouverture — clé en main.",
-        "alt": "Aménagement de restaurant"
+        "title": "Restauration<br/>& HoReCa",
+        "desc": "Restaurants, bars, cafés et hôtels – de la conception individuelle à l’aménagement intérieur, jusqu’à l’ouverture clé en main.",
+        "more": "Découvrir les projets",
+        "alt": "Bar avec comptoir éclairé, tabourets et fauteuil lounge"
       },
       "buero": {
         "num": "№ 04 — Bureau",

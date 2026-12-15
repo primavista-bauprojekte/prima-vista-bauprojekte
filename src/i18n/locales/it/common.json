@@ -101,12 +101,14 @@
       "contactForm": "Modulo di contatto"
     },
     "admin": "Admin",
+    "groupSites": "Siti web del gruppo",
     "imprint": "Note legali",
     "privacy": "Privacy",
     "copyright": "© 2026 Prima Vista Bauprojekte GmbH"
   },
   "contact": {
     "primary": "Contatto principale",
+    "short": "Contatto",
     "secondary": "Contatto alternativo (Sonja)",
     "swiss": "Contatto in Svizzera",
     "whatsapp": "Contatto principale su WhatsApp"

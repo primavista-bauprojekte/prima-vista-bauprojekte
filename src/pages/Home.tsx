@@ -66,12 +66,12 @@ export default function Home() {
             </div>
           </Link>
           <Link className="pkg-card reveal" data-delay="3" to="/gastronomie-ausbau">
-            <img src="/assets/img/proj-restaurant-dining.webp" alt={t('packages.items.gastronomie.alt')} width="1448" height="1086" loading="lazy" />
+            <img src="/assets/img/gastronomie-horeca.webp" alt={t('packages.items.gastronomie.alt')} width="1672" height="941" loading="lazy" />
             <div className="pkg-card__body">
               <span className="pkg-card__num">{t('packages.items.gastronomie.num')}</span>
               <h3 className="pkg-card__title"><Trans i18nKey="home:packages.items.gastronomie.title" components={RICH} /></h3>
               <p className="pkg-card__desc">{t('packages.items.gastronomie.desc')}</p>
-              <span className="pkg-card__more">{t('common:cta.learnMore')} <span>&gt;</span></span>
+              <span className="pkg-card__more">{t('packages.items.gastronomie.more')} <span>&gt;</span></span>
             </div>
           </Link>
           <Link className="pkg-card reveal" data-delay="4" to="/buero-ausbau">

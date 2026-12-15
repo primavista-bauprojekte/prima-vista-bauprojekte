@@ -1,0 +1,40 @@
+/* Completed projects on the Gastronomie & HoReCa page */
+.horeca { background: var(--pv-cream-paper); padding: 96px 0 0; color: var(--pv-text-on-light); }
+.horeca__inner { max-width: var(--pv-shell); margin: 0 auto; padding: 0 var(--pv-shell-gutter); }
+.horeca h2 {
+  margin: 20px 0 56px;
+  font-family: var(--pv-font-serif);
+  font-size: clamp(36px, 4.6vw, 64px);
+  font-weight: 500;
+  line-height: 1.05;
+}
+.horeca h2 em { color: var(--pv-copper-ink); }
+.horeca__group {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  gap: 24px 48px;
+  padding: 40px 0;
+  border-top: 1px solid var(--pv-text-on-light-faint);
+}
+.horeca__group h3 { margin: 0; font-family: var(--pv-font-serif); font-size: 1.75rem; font-weight: 500; line-height: 1.15; }
+.horeca__cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; list-style: none; margin: 0; padding: 0; }
+.horeca__card { display: flex; flex-direction: column; gap: 4px; color: inherit; text-decoration: none; }
+.horeca__card img { width: 100%; height: auto; aspect-ratio: 4 / 3; margin-bottom: 12px; object-fit: cover; }
+.horeca__card strong { font-family: var(--pv-font-serif); font-size: 1.375rem; font-weight: 500; line-height: 1.2; }
+.horeca__card:hover strong { color: var(--pv-copper-ink); }
+.horeca__card span { font-size: 14px; color: var(--pv-text-on-light-muted); }
+.horeca__empty { margin: 4px 0 0; font-size: 16px; line-height: 1.6; color: var(--pv-text-on-light-muted); }
+.horeca__empty a { color: var(--pv-copper-ink); text-decoration: underline; text-underline-offset: 3px; }
+.horeca__calc { padding-top: 72px; border-top: 1px solid var(--pv-text-on-light-faint); }
+.horeca__calc h2 { margin-bottom: 0; }
+.horeca + .kalkulator { padding-top: 56px; }
+
+@media (max-width: 900px) {
+  .horeca { padding-top: 64px; }
+  .horeca h2 { margin-bottom: 40px; }
+  .horeca__group { grid-template-columns: 1fr; }
+  .horeca__cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .horeca__cards { grid-template-columns: 1fr; }
+}

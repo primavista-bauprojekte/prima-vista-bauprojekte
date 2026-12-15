@@ -1,6 +1,9 @@
 export type ProjectSize = 'lg' | 'md' | 'sm' | 'tall' | 'wide' | 'sq';
 export type ProjectTag = 'wohnsitz' | 'gastro' | 'bad' | 'kueche' | 'commercial';
 
+export const HORECA_CATEGORIES = ['restaurants', 'bars', 'hotels', 'zimmer'] as const;
+export type HorecaCategory = (typeof HORECA_CATEGORIES)[number];
+
 export type Project = {
   num: string;
   slug: string;
@@ -10,6 +13,8 @@ export type Project = {
   src: string;
   size: ProjectSize;
   tags: ProjectTag[];
+  /** Group on the Gastronomie & HoReCa page. */
+  horeca?: HorecaCategory;
   revealDelay?: number;
   /* Detail page data */
   detail?: ProjectDetail;
@@ -65,7 +70,7 @@ export const PROJECTS: Project[] = [
     },
   },
   {
-    num: '№ 147', slug: 'zoi-restaurant', title: 'Zoi — Restaurant · Frankfurt · 2026', ttl: 'Restaurant Zoi', meta: 'Gastronomie · Frankfurt · 2026', src: '/assets/img/projects/zoi-restaurant-01.webp', size: 'lg', tags: ['gastro'],
+    num: '№ 147', slug: 'zoi-restaurant', title: 'Zoi — Restaurant · Frankfurt · 2026', ttl: 'Restaurant Zoi', meta: 'Gastronomie · Frankfurt · 2026', src: '/assets/img/projects/zoi-restaurant-01.webp', size: 'lg', tags: ['gastro'], horeca: 'restaurants',
     detail: {
       heroImg: '/assets/img/projects/zoi-restaurant-01.webp',
       headline: 'Restaurant Zoi',
@@ -123,7 +128,7 @@ export const PROJECTS: Project[] = [
     },
   },
   {
-    num: '№ 142', slug: 'riad-restaurant', title: 'Riad — Restaurant · Frankfurt · 2025', ttl: 'Riad-Restaurant', meta: 'Gastronomie · Frankfurt · 2025', src: '/assets/img/projects/riad-restaurant-01.webp', size: 'tall', tags: ['gastro'],
+    num: '№ 142', slug: 'riad-restaurant', title: 'Riad — Restaurant · Frankfurt · 2025', ttl: 'Riad-Restaurant', meta: 'Gastronomie · Frankfurt · 2025', src: '/assets/img/projects/riad-restaurant-01.webp', size: 'tall', tags: ['gastro'], horeca: 'restaurants',
     detail: {
       heroImg: '/assets/img/projects/riad-restaurant-01.webp',
       headline: 'Riad-Restaurant',
@@ -186,7 +191,7 @@ export const PROJECTS: Project[] = [
     },
   },
   {
-    num: '№ 141', slug: 'spa-bad-hotel', title: 'Spa-Bad — Hotel · Emmenbrücke · 2025', ttl: 'Spa-Bad', meta: 'Hotel · Emmenbrücke · 2025', src: '/assets/img/projects/spa-bad-hotel-01.webp', size: 'sm', tags: ['commercial', 'bad'], revealDelay: 1,
+    num: '№ 141', slug: 'spa-bad-hotel', title: 'Spa-Bad — Hotel · Emmenbrücke · 2025', ttl: 'Spa-Bad', meta: 'Hotel · Emmenbrücke · 2025', src: '/assets/img/projects/spa-bad-hotel-01.webp', size: 'sm', tags: ['commercial', 'bad'], horeca: 'hotels', revealDelay: 1,
     detail: {
       heroImg: '/assets/img/projects/spa-bad-hotel-01.webp',
       headline: 'Spa-Bad im Hotel',
@@ -227,21 +232,32 @@ export const PROJECTS: Project[] = [
     },
   },
   {
-    num: '№ 139', slug: 'sushi-counter', title: 'Sushi Counter · Wiesbaden · 2025', ttl: 'Sushi Counter', meta: 'Gastronomie · Wiesbaden · 2025', src: '/assets/img/projects/sushi-counter-01.webp', size: 'wide', tags: ['gastro'],
+    num: '№ 139', slug: 'sushi-counter', title: 'Sushi-Restaurant · Frankfurt am Main', ttl: 'Sushi-Restaurant', meta: 'Gastronomie · Frankfurt am Main', src: '/assets/img/projects/sushi-counter-01.webp', size: 'wide', tags: ['gastro'], horeca: 'restaurants',
     detail: {
       heroImg: '/assets/img/projects/sushi-counter-01.webp',
-      headline: 'Sushi Counter',
-      location: 'Wiesbaden-Innenstadt',
+      headline: 'Sushi-Restaurant',
+      location: 'Frankfurt am Main',
       year: '2025',
       area: '110 m²',
       duration: '9 Wochen',
       scope: 'Gastronomieausbau',
       description: [
-        'Ein Tresen mit 16 Sitzplätzen aus geöltem Eichenholz, integrierter Kühlung und einem Bereich für die Zubereitung vor den Gästen.',
-        'Der kompakte Raum wurde bis ins Detail geplant: Belüftungsanlage, Wasseraufbereitung, Sushi-Vitrine und eine minimalistische Holzverkleidung, die japanische Schlichtheit mit Wiesbadener Gründerzeit verbindet.',
+        'Ein individuelles Gastronomiekonzept, das asiatische Inspiration mit modernem Interior Design verbindet.',
+        'Natürliche Holzelemente, eine außergewöhnliche Deckengestaltung, dekorative Wandbeläge, begrünte Wandflächen und ein harmonisches Beleuchtungskonzept schaffen eine unverwechselbare Atmosphäre.',
+        'Ein Gastronomieprojekt mit Charakter, Funktionalität und Liebe zum Detail.',
+        'Konzept & Interior Design: Julius Barar. Bauliche Realisierung: Prima Vista Bauprojekte.',
       ],
       gewerke: ['Schreinerei', 'Lüftung', 'Kältetechnik', 'Sanitär', 'Elektro', 'Bodenbelag'],
-      gallery: ['/assets/img/projects/sushi-counter-01.webp', '/assets/img/projects/sushi-counter-02.webp'],
+      gallery: [
+        '/assets/img/projects/sushi-counter-01.webp',
+        '/assets/img/projects/sushi-counter-02.webp',
+        '/assets/img/projects/sushi-restaurant-01.webp',
+        '/assets/img/projects/sushi-restaurant-02.webp',
+        '/assets/img/projects/sushi-restaurant-03.webp',
+        '/assets/img/projects/sushi-restaurant-04.webp',
+        '/assets/img/projects/sushi-restaurant-05.webp',
+        '/assets/img/projects/sushi-restaurant-06.webp',
+      ],
     },
   },
   {
@@ -299,7 +315,7 @@ export const PROJECTS: Project[] = [
     },
   },
   {
-    num: '№ 142b', slug: 'riad-bar-ecke', title: 'Riad — Bar-Ecke · Frankfurt · 2025', ttl: 'Riad-Bar-Ecke', meta: 'Gastronomie · Frankfurt · 2025', src: '/assets/img/projects/riad-restaurant-03.webp', size: 'tall', tags: ['gastro'],
+    num: '№ 142b', slug: 'riad-bar-ecke', title: 'Riad — Bar-Ecke · Frankfurt · 2025', ttl: 'Riad-Bar-Ecke', meta: 'Gastronomie · Frankfurt · 2025', src: '/assets/img/projects/riad-restaurant-03.webp', size: 'tall', tags: ['gastro'], horeca: 'bars',
     detail: {
       heroImg: '/assets/img/projects/riad-restaurant-03.webp',
       headline: 'Riad-Bar-Ecke',
@@ -335,7 +351,7 @@ export const PROJECTS: Project[] = [
     },
   },
   {
-    num: '№ 146', slug: 'wine-bar', title: 'Wine Bar · Frankfurt · 2026', ttl: 'Wine Bar', meta: 'Gastronomie · Frankfurt · 2026', src: '/assets/img/projects/wine-bar-01.webp', size: 'sm', tags: ['gastro'],
+    num: '№ 146', slug: 'wine-bar', title: 'Wine Bar · Frankfurt · 2026', ttl: 'Wine Bar', meta: 'Gastronomie · Frankfurt · 2026', src: '/assets/img/projects/wine-bar-01.webp', size: 'sm', tags: ['gastro'], horeca: 'bars',
     detail: {
       heroImg: '/assets/img/projects/wine-bar-01.webp',
       headline: 'Wine Bar',
@@ -353,7 +369,7 @@ export const PROJECTS: Project[] = [
     },
   },
   {
-    num: '№ 141b', slug: 'spa-korridor', title: 'Spa-Korridor · Emmenbrücke · 2025', ttl: 'Spa-Korridor', meta: 'Hotel · Emmenbrücke · 2025', src: '/assets/img/proj-spa-bath.webp', size: 'sm', tags: ['commercial'], revealDelay: 1,
+    num: '№ 141b', slug: 'spa-korridor', title: 'Spa-Korridor · Emmenbrücke · 2025', ttl: 'Spa-Korridor', meta: 'Hotel · Emmenbrücke · 2025', src: '/assets/img/proj-spa-bath.webp', size: 'sm', tags: ['commercial'], horeca: 'hotels', revealDelay: 1,
     detail: {
       heroImg: '/assets/img/proj-spa-bath.webp',
       headline: 'Spa-Korridor',

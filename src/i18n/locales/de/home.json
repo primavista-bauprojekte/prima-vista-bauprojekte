@@ -121,9 +121,10 @@
       },
       "gastronomie": {
         "num": "№ 03 — Konzept",
-        "title": "Gastronomieausbau",
-        "desc": "Restaurants, Bars, Hotels: von der Konzeptphase bis zur Eröffnung — schlüsselfertig.",
-        "alt": "Gastronomieausbau"
+        "title": "Gastronomie & HoReCa",
+        "desc": "Restaurants, Bars, Cafés und Hotels – von der individuellen Konzeption über den Innenausbau bis zur schlüsselfertigen Eröffnung.",
+        "more": "Projekte entdecken",
+        "alt": "Bar mit beleuchtetem Tresen, Barhockern und Loungesessel"
       },
       "buero": {
         "num": "№ 04 — Büro",
