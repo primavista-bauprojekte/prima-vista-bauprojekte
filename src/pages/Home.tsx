@@ -8,6 +8,7 @@ import HomeAboutVideo from '../components/home/HomeAboutVideo';
 import HomeHero from '../components/home/HomeHero';
 import HomeHeroPhotos from '../components/home/HomeHeroPhotos';
 import HomeMarquee from '../components/home/HomeMarquee';
+import HomeShowroom from '../components/home/HomeShowroom';
 import HomeKalkulatorLive from '../components/home/HomeKalkulatorLive';
 import HomeBlitzLive from '../components/home/HomeBlitzLive';
 import InstagramFeed from '../components/home/InstagramFeed';
@@ -85,6 +86,9 @@ export default function Home() {
           </Link>
         </div>
       </section>
+
+      {/* SHOWROOM */}
+      <HomeShowroom />
 
       {/* SERVICES OVERVIEW */}
       <section className="packages-showcase">

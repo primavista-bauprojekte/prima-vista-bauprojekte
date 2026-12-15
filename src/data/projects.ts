@@ -239,7 +239,7 @@ export const PROJECTS: Project[] = [
       location: 'Frankfurt am Main',
       year: '2025',
       area: '110 m²',
-      duration: '9 Wochen',
+      duration: '9–11 Wochen',
       scope: 'Gastronomieausbau',
       description: [
         'Ein individuelles Gastronomiekonzept, das asiatische Inspiration mit modernem Interior Design verbindet.',

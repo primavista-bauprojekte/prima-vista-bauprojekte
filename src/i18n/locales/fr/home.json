@@ -178,6 +178,10 @@
     "request": "Demander un devis express",
     "appointment": "Prendre rendez-vous"
   },
+  "showroom": {
+    "eyebrow": "Showroom en ligne",
+    "open": "Ouvrir la galerie de matériaux"
+  },
   "trades": {
     "eyebrow": "Travaux",
     "title": "Dix-neuf corps de métier,<br/><em>une seule main.</em>",

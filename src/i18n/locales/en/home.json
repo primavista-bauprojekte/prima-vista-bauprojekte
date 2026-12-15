@@ -178,6 +178,10 @@
     "request": "Request an express quote",
     "appointment": "Book an appointment"
   },
+  "showroom": {
+    "eyebrow": "Online showroom",
+    "open": "Open the material gallery"
+  },
   "trades": {
     "eyebrow": "Trades",
     "title": "Nineteen trades,<br/><em>one hand.</em>",
