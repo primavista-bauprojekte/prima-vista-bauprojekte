@@ -164,13 +164,13 @@ export const PROJECTS: Project[] = [
         'Ein besonderer Fokus lag auf der thermischen Sanierung der Gebäudehülle bei gleichzeitiger Bewahrung des brutalistischen Charakters.',
       ],
       gewerke: ['Rohbau', 'Fassade & WDVS', 'Fenstertechnik', 'Trockenbau', 'Elektro', 'Sanitär', 'Böden', 'Maler'],
-      gallery: ['/assets/img/proj-concrete-sofa-tall.webp', '/assets/img/proj-concrete-corner.webp'],
+      gallery: ['/assets/img/proj-concrete-sofa-tall.webp', '/assets/img/projects/concrete-corner-01.webp'],
     },
   },
   {
-    num: '№ 140', slug: 'kueche-eichenholz', title: 'Eichenholzküche · Frankfurt · 2025', ttl: 'Eichenholzküche', meta: 'Wohnen · Frankfurt · 2025', src: '/assets/img/proj-kitchen-oak.webp', size: 'sm', tags: ['wohnsitz', 'kueche'],
+    num: '№ 140', slug: 'kueche-eichenholz', title: 'Eichenholzküche · Frankfurt · 2025', ttl: 'Eichenholzküche', meta: 'Wohnen · Frankfurt · 2025', src: '/assets/img/projects/kueche-eichenholz-01.webp', size: 'sm', tags: ['wohnsitz', 'kueche'],
     detail: {
-      heroImg: '/assets/img/proj-kitchen-oak.webp',
+      heroImg: '/assets/img/projects/kueche-eichenholz-01.webp',
       headline: 'Eichenholzküche',
       location: 'Frankfurt-Nordend',
       year: '2025',
@@ -182,7 +182,7 @@ export const PROJECTS: Project[] = [
         'Der gesamte Koch- und Essbereich wurde neu strukturiert: neue Elektro- und Wasseranschlüsse, Fußbodenheizung, LED-Lichtband und ein nahtloser Übergang zum Wohnbereich.',
       ],
       gewerke: ['Schreinerei', 'Elektro', 'Sanitär', 'Bodenbelag', 'Maler'],
-      gallery: ['/assets/img/proj-kitchen-oak.webp'],
+      gallery: ['/assets/img/projects/kueche-eichenholz-01.webp'],
     },
   },
   {
@@ -209,9 +209,9 @@ export const PROJECTS: Project[] = [
     },
   },
   {
-    num: '№ 145', slug: 'office-lobby', title: 'Office Lobby · Frankfurt · 2026', ttl: 'Office Lobby', meta: 'Gewerbe · Frankfurt · 2026', src: '/assets/img/photo-altbausanierung.webp', size: 'sm', tags: ['commercial'], revealDelay: 2,
+    num: '№ 145', slug: 'office-lobby', title: 'Office Lobby · Frankfurt · 2026', ttl: 'Office Lobby', meta: 'Gewerbe · Frankfurt · 2026', src: '/assets/img/hero/atrium-tree-1600.webp', size: 'sm', tags: ['commercial'], revealDelay: 2,
     detail: {
-      heroImg: '/assets/img/photo-altbausanierung.webp',
+      heroImg: '/assets/img/hero/atrium-tree-1600.webp',
       headline: 'Office Lobby',
       location: 'Frankfurt-Innenstadt',
       year: '2026',
@@ -223,13 +223,13 @@ export const PROJECTS: Project[] = [
         'Die Bodengestaltung kombiniert großformatige Feinsteinzeugplatten mit eingelassenen Metallstreifen — ein visuelles Leitsystem, das Besucher intuitiv zum Empfang führt.',
       ],
       gewerke: ['Trockenbau', 'Bodenbelag', 'Elektro', 'Maler', 'Möbelbau', 'Bepflanzung'],
-      gallery: ['/assets/img/photo-altbausanierung.webp', '/assets/img/proj-spa-corridor.webp'],
+      gallery: ['/assets/img/hero/atrium-tree-1600.webp'],
     },
   },
   {
-    num: '№ 139', slug: 'sushi-counter', title: 'Sushi Counter · Wiesbaden · 2025', ttl: 'Sushi Counter', meta: 'Gastronomie · Wiesbaden · 2025', src: '/assets/img/proj-sushi-wide.webp', size: 'wide', tags: ['gastro'],
+    num: '№ 139', slug: 'sushi-counter', title: 'Sushi Counter · Wiesbaden · 2025', ttl: 'Sushi Counter', meta: 'Gastronomie · Wiesbaden · 2025', src: '/assets/img/projects/sushi-counter-01.webp', size: 'wide', tags: ['gastro'],
     detail: {
-      heroImg: '/assets/img/proj-sushi-wide.webp',
+      heroImg: '/assets/img/projects/sushi-counter-01.webp',
       headline: 'Sushi Counter',
       location: 'Wiesbaden-Innenstadt',
       year: '2025',
@@ -241,13 +241,13 @@ export const PROJECTS: Project[] = [
         'Der kompakte Raum wurde bis ins Detail geplant: Belüftungsanlage, Wasseraufbereitung, Sushi-Vitrine und eine minimalistische Holzverkleidung, die japanische Schlichtheit mit Wiesbadener Gründerzeit verbindet.',
       ],
       gewerke: ['Schreinerei', 'Lüftung', 'Kältetechnik', 'Sanitär', 'Elektro', 'Bodenbelag'],
-      gallery: ['/assets/img/proj-sushi-wide.webp'],
+      gallery: ['/assets/img/projects/sushi-counter-01.webp', '/assets/img/projects/sushi-counter-02.webp'],
     },
   },
   {
-    num: '№ 136', slug: 'treppenhaus-sichtbeton', title: 'Sichtbeton-Treppenhaus · Luzern · 2024', ttl: 'Treppenhaus', meta: 'Gewerbe · Luzern · 2024', src: '/assets/img/proj-stairs-concrete.webp', size: 'tall', tags: ['commercial'], revealDelay: 1,
+    num: '№ 136', slug: 'treppenhaus-sichtbeton', title: 'Sichtbeton-Treppenhaus · Luzern · 2024', ttl: 'Treppenhaus', meta: 'Gewerbe · Luzern · 2024', src: '/assets/img/projects/treppenhaus-sichtbeton-01.webp', size: 'tall', tags: ['commercial'], revealDelay: 1,
     detail: {
-      heroImg: '/assets/img/proj-stairs-concrete.webp',
+      heroImg: '/assets/img/projects/treppenhaus-sichtbeton-01.webp',
       headline: 'Sichtbeton-Treppenhaus',
       location: 'Luzern, Innerschweiz',
       year: '2024',
@@ -259,13 +259,13 @@ export const PROJECTS: Project[] = [
         'Die bestehende Holztreppe wurde rückgebaut und durch eine monolithische Betonkonstruktion ersetzt — gegossen vor Ort, geschliffen und versiegelt.',
       ],
       gewerke: ['Rohbau', 'Treppen & Geländer', 'Elektro', 'Maler'],
-      gallery: ['/assets/img/proj-stairs-concrete.webp'],
+      gallery: ['/assets/img/projects/treppenhaus-sichtbeton-01.webp'],
     },
   },
   {
-    num: '№ 143', slug: 'doppelbad', title: 'Doppelbad · Frankfurt · 2025', ttl: 'Doppelbad', meta: 'Wohnen · Frankfurt · 2025', src: '/assets/img/proj-bath-double.webp', size: 'sm', tags: ['wohnsitz', 'bad'],
+    num: '№ 143', slug: 'doppelbad', title: 'Doppelbad · Frankfurt · 2025', ttl: 'Doppelbad', meta: 'Wohnen · Frankfurt · 2025', src: '/assets/img/projects/doppelbad-01.webp', size: 'sm', tags: ['wohnsitz', 'bad'],
     detail: {
-      heroImg: '/assets/img/proj-bath-double.webp',
+      heroImg: '/assets/img/projects/doppelbad-01.webp',
       headline: 'Doppelbad',
       location: 'Frankfurt-Westend',
       year: '2025',
@@ -277,13 +277,13 @@ export const PROJECTS: Project[] = [
         'Bodenbündige Duschen, wandhängende WCs und ein maßgefertigter Doppelwaschtisch aus Corian runden die Ausstattung ab.',
       ],
       gewerke: ['Sanitär', 'Fliesen', 'Elektro', 'Trockenbau', 'Maler'],
-      gallery: ['/assets/img/proj-bath-double.webp'],
+      gallery: ['/assets/img/projects/doppelbad-01.webp'],
     },
   },
   {
-    num: '№ 137', slug: 'naturstein-bad', title: 'Naturstein-Bad · Sachsenhausen · 2024', ttl: 'Naturstein-Bad', meta: 'Wohnen · Sachsenhausen · 2024', src: '/assets/img/proj-bath-stone.webp', size: 'sm', tags: ['wohnsitz', 'bad'], revealDelay: 1,
+    num: '№ 137', slug: 'naturstein-bad', title: 'Naturstein-Bad · Sachsenhausen · 2024', ttl: 'Naturstein-Bad', meta: 'Wohnen · Sachsenhausen · 2024', src: '/assets/img/projects/naturstein-bad-01.webp', size: 'sm', tags: ['wohnsitz', 'bad'], revealDelay: 1,
     detail: {
-      heroImg: '/assets/img/proj-bath-stone.webp',
+      heroImg: '/assets/img/projects/naturstein-bad-01.webp',
       headline: 'Naturstein-Bad',
       location: 'Frankfurt-Sachsenhausen',
       year: '2024',
@@ -295,7 +295,7 @@ export const PROJECTS: Project[] = [
         'Die Platten wurden mit minimalen Dehnungsfugen auf Fuge verlegt — das Ergebnis wirkt wie aus einem Stück.',
       ],
       gewerke: ['Sanitär', 'Naturstein', 'Elektro', 'Abdichtung'],
-      gallery: ['/assets/img/proj-bath-stone.webp'],
+      gallery: ['/assets/img/projects/naturstein-bad-01.webp'],
     },
   },
   {
@@ -317,9 +317,9 @@ export const PROJECTS: Project[] = [
     },
   },
   {
-    num: '№ 138b', slug: 'concrete-corner', title: 'Concrete Corner · Luzern · 2024', ttl: 'Concrete Corner', meta: 'Wohnen · Luzern · 2024', src: '/assets/img/proj-concrete-corner.webp', size: 'lg', tags: ['wohnsitz'], revealDelay: 1,
+    num: '№ 138b', slug: 'concrete-corner', title: 'Concrete Corner · Luzern · 2024', ttl: 'Concrete Corner', meta: 'Wohnen · Luzern · 2024', src: '/assets/img/projects/concrete-corner-01.webp', size: 'lg', tags: ['wohnsitz'], revealDelay: 1,
     detail: {
-      heroImg: '/assets/img/proj-concrete-corner.webp',
+      heroImg: '/assets/img/projects/concrete-corner-01.webp',
       headline: 'Concrete Corner',
       location: 'Luzern, Innerschweiz',
       year: '2024',
@@ -331,13 +331,13 @@ export const PROJECTS: Project[] = [
         'Die Sichtbetonwände wurden geschliffen und mit einer transparenten Versiegelung geschützt.',
       ],
       gewerke: ['Rohbau', 'Fenstertechnik', 'Elektro', 'Bodenbelag'],
-      gallery: ['/assets/img/proj-concrete-corner.webp', '/assets/img/proj-concrete-sofa-tall.webp'],
+      gallery: ['/assets/img/projects/concrete-corner-01.webp', '/assets/img/proj-concrete-sofa-tall.webp'],
     },
   },
   {
-    num: '№ 146', slug: 'wine-bar', title: 'Wine Bar · Frankfurt · 2026', ttl: 'Wine Bar', meta: 'Gastronomie · Frankfurt · 2026', src: '/assets/img/proj-wine-restaurant.webp', size: 'sm', tags: ['gastro'],
+    num: '№ 146', slug: 'wine-bar', title: 'Wine Bar · Frankfurt · 2026', ttl: 'Wine Bar', meta: 'Gastronomie · Frankfurt · 2026', src: '/assets/img/projects/wine-bar-01.webp', size: 'sm', tags: ['gastro'],
     detail: {
-      heroImg: '/assets/img/proj-wine-restaurant.webp',
+      heroImg: '/assets/img/projects/wine-bar-01.webp',
       headline: 'Wine Bar',
       location: 'Frankfurt-Innenstadt',
       year: '2026',
@@ -349,13 +349,13 @@ export const PROJECTS: Project[] = [
         'Die Klimaanlage wurde speziell für die Weinlagerung dimensioniert — getrennte Zonen für Rot- und Weißwein.',
       ],
       gewerke: ['Schreinerei', 'Kältetechnik', 'Elektro', 'Sanitär', 'Bodenbelag', 'Maler'],
-      gallery: ['/assets/img/proj-wine-restaurant.webp'],
+      gallery: ['/assets/img/projects/wine-bar-01.webp'],
     },
   },
   {
-    num: '№ 141b', slug: 'spa-korridor', title: 'Spa-Korridor · Emmenbrücke · 2025', ttl: 'Spa-Korridor', meta: 'Hotel · Emmenbrücke · 2025', src: '/assets/img/proj-spa-corridor.webp', size: 'sm', tags: ['commercial'], revealDelay: 1,
+    num: '№ 141b', slug: 'spa-korridor', title: 'Spa-Korridor · Emmenbrücke · 2025', ttl: 'Spa-Korridor', meta: 'Hotel · Emmenbrücke · 2025', src: '/assets/img/proj-spa-bath.webp', size: 'sm', tags: ['commercial'], revealDelay: 1,
     detail: {
-      heroImg: '/assets/img/proj-spa-corridor.webp',
+      heroImg: '/assets/img/proj-spa-bath.webp',
       headline: 'Spa-Korridor',
       location: 'Emmenbrücke, Innerschweiz',
       year: '2025',
@@ -366,7 +366,7 @@ export const PROJECTS: Project[] = [
         'Der Übergangsbereich zwischen Hotelzimmern und Spa-Bereich — gestaltet als meditativer Korridor mit indirektem Licht, Eichenholzlamellen und einem Wasserspiel am Ende des Gangs.',
       ],
       gewerke: ['Trockenbau', 'Elektro', 'Bodenbelag', 'Maler', 'Schreinerei'],
-      gallery: ['/assets/img/proj-spa-corridor.webp', '/assets/img/projects/spa-bad-hotel-01.webp'],
+      gallery: ['/assets/img/proj-spa-bath.webp', '/assets/img/proj-spa-corridor.webp', '/assets/img/projects/spa-bad-hotel-01.webp'],
     },
   },
   {
@@ -392,9 +392,9 @@ export const PROJECTS: Project[] = [
     },
   },
   {
-    num: '№ 145b', slug: 'lobby-garden', title: 'Lobby Garden · Frankfurt · 2026', ttl: 'Lobby Garden', meta: 'Gewerbe · Frankfurt · 2026', src: '/assets/img/proj-concrete-sofa-tall.webp', size: 'wide', tags: ['commercial'],
+    num: '№ 145b', slug: 'lobby-garden', title: 'Lobby Garden · Frankfurt · 2026', ttl: 'Lobby Garden', meta: 'Gewerbe · Frankfurt · 2026', src: '/assets/img/hero/atrium-tree-1600.webp', size: 'wide', tags: ['commercial'],
     detail: {
-      heroImg: '/assets/img/proj-concrete-sofa-tall.webp',
+      heroImg: '/assets/img/hero/atrium-tree-1600.webp',
       headline: 'Lobby Garden',
       location: 'Frankfurt-Innenstadt',
       year: '2026',
@@ -406,7 +406,7 @@ export const PROJECTS: Project[] = [
         'Bewässerung und Drainage wurden unter dem Bodenbelag verborgen; das Licht wird über einen automatisierten Tageslichtzyklus gesteuert.',
       ],
       gewerke: ['Bepflanzung', 'Sanitär', 'Elektro', 'Bodenbelag', 'Möbelbau'],
-      gallery: ['/assets/img/proj-concrete-sofa-tall.webp', '/assets/img/photo-altbausanierung.webp'],
+      gallery: ['/assets/img/hero/atrium-tree-1600.webp'],
     },
   },
   {
