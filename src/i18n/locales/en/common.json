@@ -101,6 +101,7 @@
       "contactForm": "Contact form"
     },
     "admin": "Admin",
+    "group": { "bau": "Construction", "sanierung": "Renovation", "bauprojekte": "Building projects", "trockenbau": "Drywall", "reinigung": "Eco cleaning" },
     "groupSites": "Websites of the group",
     "imprint": "Imprint",
     "privacy": "Privacy",

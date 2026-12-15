@@ -101,6 +101,7 @@
       "contactForm": "Formulaire de contact"
     },
     "admin": "Admin",
+    "group": { "bau": "Construction", "sanierung": "Rénovation", "bauprojekte": "Projets de construction", "trockenbau": "Cloisons sèches", "reinigung": "Nettoyage bio" },
     "groupSites": "Sites web du groupe",
     "imprint": "Mentions légales",
     "privacy": "Confidentialité",

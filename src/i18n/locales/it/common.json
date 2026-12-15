@@ -101,6 +101,7 @@
       "contactForm": "Modulo di contatto"
     },
     "admin": "Admin",
+    "group": { "bau": "Costruzioni", "sanierung": "Ristrutturazione", "bauprojekte": "Progetti edili", "trockenbau": "Cartongesso", "reinigung": "Pulizia bio" },
     "groupSites": "Siti web del gruppo",
     "imprint": "Note legali",
     "privacy": "Privacy",
