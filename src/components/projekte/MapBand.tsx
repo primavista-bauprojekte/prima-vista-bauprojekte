@@ -24,7 +24,7 @@ export default function MapBand() {
           </ul>
         </div>
         <div className="map-band__photo reveal reveal--right" data-delay="1">
-          <img src="/assets/img/proj-team-jacket.webp" alt={t('map.photoAlt')} width="900" height="1600" loading="lazy" />
+          <img src="/assets/img/team-baustelle.webp" alt={t('map.photoAlt')} width="1024" height="1536" loading="lazy" />
           <div className="map-band__photo-label">
             <span>{t('map.photoLabel')}</span>
           </div>

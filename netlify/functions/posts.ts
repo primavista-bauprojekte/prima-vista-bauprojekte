@@ -15,6 +15,7 @@ import {
 import { asString, errorResponse, json, methodNotAllowed, readJson } from './_shared/http';
 import { normalizeLocale, type Locale } from '../../server/i18n.js';
 import { normalizeCoverImageUrl } from '../../src/utils/contentSecurity';
+import { currentCoverImageUrl } from '../../src/utils/renamedCoverImages';
 
 type PostPayload = {
   title: string;
@@ -40,7 +41,7 @@ function serialize(
     title: source.title,
     slug: post.slug,
     author: post.author,
-    coverImageUrl: normalizeCoverImageUrl(post.coverImageUrl),
+    coverImageUrl: currentCoverImageUrl(normalizeCoverImageUrl(post.coverImageUrl)),
     body: source.body,
     excerpt: source.excerpt,
     readingTime: source.readingTime,

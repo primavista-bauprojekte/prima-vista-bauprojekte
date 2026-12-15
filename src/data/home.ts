@@ -82,14 +82,14 @@ export const FEATURED_HOME_PROJECTS: Array<LightboxItem & { slug: string; gridCl
   },
   {
     slug: 'office-lobby',
-    src: '/assets/img/proj-spa-corridor.webp',
+    src: '/assets/img/hero/atrium-tree-1600.webp',
     title: 'Lobby — Office · Frankfurt · 2026',
     year: '2026',
     alt: 'Lobby Office Frankfurt',
     gridClass: 'proj--e',
     revealDelay: 2,
-    width: 1500,
-    height: 1125,
+    width: 1600,
+    height: 1143,
   },
 ];
 
