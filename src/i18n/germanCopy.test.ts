@@ -13,7 +13,7 @@ describe('German compound-word copy', () => {
     expect(headings).toEqual([
       'Haussanierung',
       'Wohnungssanierung',
-      'Gastronomieausbau',
+      'Gastronomie & HoReCa',
       'Büroausbau',
     ]);
   });

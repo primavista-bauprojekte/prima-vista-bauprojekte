@@ -181,17 +181,19 @@
       "gewerke": ["Drywall", "Flooring", "Electrical", "Painting", "Cabinetry", "Planting"]
     },
     "sushi-counter": {
-      "title": "Sushi Counter · Wiesbaden · 2025",
-      "ttl": "Sushi Counter",
-      "meta": "Hospitality · Wiesbaden · 2025",
-      "headline": "Sushi Counter",
-      "location": "Wiesbaden city centre",
+      "title": "Sushi restaurant · Frankfurt am Main",
+      "ttl": "Sushi restaurant",
+      "meta": "Hospitality · Frankfurt am Main",
+      "headline": "Sushi restaurant",
+      "location": "Frankfurt am Main",
       "area": "110 m²",
       "duration": "9 weeks",
       "scope": "Hospitality fit-out",
       "description": [
-        "A 16-seat counter in oiled oak with integrated refrigeration and a live-preparation zone.",
-        "The compact space was planned down to the detail: ventilation system, water treatment, sushi display case and minimalist wood cladding that combines Japanese simplicity with Wiesbaden's Gründerzeit heritage."
+        "An individual restaurant concept that combines Asian inspiration with modern interior design.",
+        "Natural wood elements, an unusual ceiling design, decorative wall coverings, planted walls and a harmonious lighting concept create an unmistakable atmosphere.",
+        "A hospitality project with character, functionality and attention to detail.",
+        "Concept & interior design: Julius Barar. Construction: Prima Vista Bauprojekte."
       ],
       "gewerke": ["Joinery", "Ventilation", "Refrigeration", "Plumbing", "Electrical", "Flooring"]
     },

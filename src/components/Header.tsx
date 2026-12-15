@@ -98,7 +98,7 @@ export default function Header() {
     <>
       <div className="pv-contact-bar">
         <a href={businessContact.primary.telHref}>
-          <span>{t('contact.primary')}:</span> <strong>{businessContact.primary.display}</strong>
+          <span>{t('contact.short')}:</span> <strong>{businessContact.primary.display}</strong>
         </a>
       </div>
       <header className={`pv-header${open ? ' is-menu-open' : ''}`}>
