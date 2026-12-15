@@ -61,6 +61,16 @@
   object-fit: cover;
   transition: transform 900ms var(--pv-ease-out);
 }
+/* Near-square picture: keep the round material samples in view. */
+.mat-grid > li:first-child .mat-tile { min-height: 600px; }
+.mat-grid > li:first-child .mat-tile img { object-position: 85% 12%; }
+/* On wide screens it stands whole on the right, with the text beside it. */
+@media (min-width: 1081px) {
+  .mat-grid > li:first-child .mat-tile { min-height: 640px; }
+  .mat-grid > li:first-child .mat-tile img { left: auto; width: 62%; object-position: 92% 10%; transform-origin: right center; }
+  .mat-grid > li:first-child .mat-tile::after { background: linear-gradient(to right, #221f1d 38.5%, rgba(34, 31, 29, 0) 62%); }
+  .mat-grid > li:first-child .mat-tile__body { max-width: 40%; }
+}
 .mat-tile:hover img { transform: scale(1.05); }
 .mat-tile::after {
   content: '';
@@ -277,6 +287,7 @@
 @media (max-width: 640px) {
   .mat-grid { grid-template-columns: 1fr; }
   .mat-tile { min-height: 300px; }
+  .mat-grid > li:first-child .mat-tile { min-height: 420px; }
   .mat-card { grid-template-columns: 1fr; }
   .mat-card__cover { aspect-ratio: 4 / 3; }
   .mat-filter { flex-wrap: nowrap; margin-inline: calc(-1 * var(--pv-shell-gutter)); padding-inline: var(--pv-shell-gutter); overflow-x: auto; }
