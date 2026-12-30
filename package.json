@@ -36,7 +36,7 @@
         "i18next": "^26.4.6",
         "jsonwebtoken": "^9.0.3",
         "mongodb": "^7.10.0",
-        "mongoose": "^9.13.1",
+        "mongoose": "^9.13.5",
         "page-flip": "^2.0.7",
         "pdfjs-dist": "^6.5.438",
         "pdfkit": "^0.21.0",
